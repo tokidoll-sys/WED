@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Свадьба Геворка и Алины</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Cormorant Garamond", serif;
+        background: #f8f6f3;
+        color: #3a2f2f;
+    }
+
+    .hero {
+        background: url("photo1.jpg") center/cover no-repeat;
+        height: 90vh;
+        position: relative;
+    }
+
+    .ornament-top {
+        background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Armenian_eternity_sign.svg/512px-Armenian_eternity_sign.svg.png");
+        background-repeat: repeat-x;
+        background-size: 80px;
+        height: 80px;
+        opacity: 0.25;
+    }
+
+    .hero-text {
+        position: absolute;
+        bottom: 15%;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        color: white;
+        text-shadow: 0 0 25px black;
+    }
+
+    .hero-text h1 {
+        font-size: 56px;
+        margin: 0;
+        font-weight: 600;
+    }
+
+    .hero-text h2 {
+        font-size: 26px;
+        margin-top: 10px;
+        font-weight: 300;
+    }
+
+    .invite-block {
+        max-width: 700px;
+        margin: 60px auto;
+        padding: 0 20px;
+        font-size: 22px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+        padding: 20px;
+        margin-bottom: 60px;
+    }
+
+    .gallery img {
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        transition: 0.4s;
+    }
+
+    .gallery img:hover {
+        transform: scale(1.03);
+    }
+
+    .footer {
+        text-align: center;
+        padding: 30px;
+        color: #7b6464;
+        font-size: 18px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="ornament-top"></div>
+
+<div class="hero">
+    <div class="hero-text">
+        <h1>Геворк & Алина</h1>
+        <h2>Мы будем счастливы разделить с вами наш особенный день</h2>
+    </div>
+</div>
+
+<div class="invite-block">
+    <p>
+        С глубокой любовью и радостью<br>
+        приглашаем вас стать частью<br>
+        одного из самых светлых моментов нашей жизни.
+    </p>
+
+    <p style="font-size: 26px; margin: 35px 0; font-weight: 600;">
+        💍 Свадьба состоится<br>
+        <b>24 января 2026 года</b><br>
+        в <b>17:00</b><br>
+        в ресторане <b>«Эдеми»</b>.
+    </p>
+
+    <p>
+        Мы будем рады видеть рядом тех, кто искренне любит и поддерживает нас.
+    </p>
+</div>
+
+<h2 style="text-align:center; margin-top:40px; font-size:34px;">Наши моменты</h2>
+
+<div class="gallery">
+    <img src="photo1.jpg" alt="">
+    <img src="photo2.jpg" alt="">
+    <img src="photo3.jpg" alt="">
+    <img src="photo4.jpg" alt="">
+</div>
+
+<div class="footer">
+    С любовью, Геворк и Алина ❤️
+</div>
+
+</body>
+</html>
+
